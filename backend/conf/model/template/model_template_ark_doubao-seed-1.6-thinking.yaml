@@ -106,9 +106,9 @@ meta:
         prefill_response: false
     conn_config:
         base_url: "https://ark.cn-beijing.volces.com/api/v3/"
-        api_key: ""
+        api_key: "9304f432-8cff-4b09-babf-cf52b47e21d9"
         timeout: 0s
-        model: "" # model_id / endpoint_id
+        model: "ep-20251113180822-pg68h" # model_id / endpoint_id
         temperature: 0.1
         frequency_penalty: 0
         presence_penalty: 0
